@@ -1,211 +1,339 @@
-<!doctype html>
-<html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SNAP JAM — Gizlilik Politikası / Privacy Policy</title>
-    <style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNAP JAM — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #162032;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #f8fafc;
+      --accent: #38bdf8;
+      --accent-bg: rgba(56, 189, 248, 0.12);
+      --badge-bg: rgba(16, 185, 129, 0.14);
+      --badge-text: #34d399;
+    }
+    @media (prefers-color-scheme: light) {
       :root {
-        --bg: #f6f2ea;
-        --card: #ffffff;
-        --ink: #1e293b;
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-alt: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #334155;
         --muted: #64748b;
-        --accent: #2e7cf6;
-        --border: #e2d9c8;
+        --heading: #0f172a;
+        --accent: #0284c7;
+        --accent-bg: rgba(2, 132, 199, 0.1);
+        --badge-bg: rgba(5, 150, 105, 0.1);
+        --badge-text: #059669;
       }
-      body {
-        margin: 0;
-        padding: 28px 16px 56px;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-        line-height: 1.65;
-      }
-      main {
-        max-width: 780px;
-        margin: 0 auto;
-        background: var(--card);
-        border: 2px solid var(--border);
-        border-radius: 20px;
-        padding: 28px 24px;
-        box-shadow: 0 8px 0 rgba(203, 191, 167, 0.55);
-      }
-      h1 {
-        margin: 0 0 6px;
-        font-size: 26px;
-      }
-      h2 {
-        margin: 24px 0 8px;
-        font-size: 18px;
-        color: var(--accent);
-      }
-      .meta {
-        color: var(--muted);
-        font-size: 13px;
-        margin-bottom: 18px;
-      }
-      .lang-nav {
-        display: inline-flex;
-        gap: 8px;
-        margin-bottom: 18px;
-      }
-      .lang-nav a {
-        text-decoration: none;
-        padding: 6px 12px;
-        border-radius: 999px;
-        background: #eef2ff;
-        color: var(--accent);
-        font-weight: 700;
-        font-size: 13px;
-      }
-      hr {
-        border: 0;
-        border-top: 2px dashed var(--border);
-        margin: 34px 0;
-      }
-      ul {
-        padding-left: 20px;
-      }
-      li {
-        margin-bottom: 6px;
-      }
-      a {
-        color: var(--accent);
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <div class="lang-nav">
-        <a href="#tr">Türkçe</a>
-        <a href="#en">English</a>
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .app-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .app-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--heading);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .pkg-badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid var(--border);
+    }
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .tabs {
+      display: inline-flex;
+      gap: 8px;
+      background: var(--surface-alt);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent-bg);
+      color: var(--accent);
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .lang-panel { display: none; }
+    .lang-panel.active { display: block; }
+    h2 {
+      color: var(--heading);
+      font-size: 1.15rem;
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .callout {
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 20px;
+    }
+    @media (max-width: 520px) {
+      header, main { padding: 18px; }
+      .app-title { font-size: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="app-meta">
+        <h1 class="app-title">SNAP JAM</h1>
+        <span class="pkg-badge">com.snapjam.game</span>
       </div>
+      <p class="subtitle">
+        Privacy Policy / Gizlilik Politikası &middot; Last updated / Son güncelleme: December 8, 2026
+      </p>
+      <div class="tabs" role="tablist" aria-label="Language / Dil">
+        <button class="tab-btn" role="tab" id="tab-en" aria-selected="true" aria-controls="panel-en" onclick="setLang('en')">English</button>
+        <button class="tab-btn" role="tab" id="tab-tr" aria-selected="false" aria-controls="panel-tr" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
 
-      <section id="tr">
-        <h1>SNAP JAM — Gizlilik Politikası</h1>
-        <p class="meta">
-          Son Güncelleme: 2026 • Geliştirici: <strong>Talha Keskin</strong> • Paket Kimliği:
-          <code>com.snapjam.game</code>
-        </p>
-
+    <main>
+      <!-- ENGLISH -->
+      <section id="panel-en" class="lang-panel active" lang="en" aria-labelledby="tab-en">
+        <h2>1. Overview</h2>
         <p>
-          Bu Gizlilik Politikası, <strong>SNAP JAM</strong> mobil bulmaca oyununu kullandığınızda
-          verilerinizin nasıl işlendiğini açıklar. Oyunu indirerek veya oynayarak bu politikayı
-          kabul etmiş olursunuz.
+          This Privacy Policy explains how <strong>SNAP JAM</strong> (<code>com.snapjam.game</code>, “the App”) handles information when you use the mobile game on Android.
+          If you have any questions, you can contact the developer at
+          <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>.
         </p>
 
-        <h2>1. Cihazda Saklanan Oyun Verileri</h2>
+        <h2>2. No Account &amp; Local Storage</h2>
         <p>
-          SNAP JAM üyelik veya kişisel hesap oluşturmanızı istemez. Bölüm ilerlemeniz, coin
-          bakiyeniz, açtığınız temalar/efektler ve ses ayarlarınız yalnızca cihazınızın yerel
-          depolama alanında saklanır.
+          SNAP JAM does <strong>not</strong> require or support user account registration, login, or cloud profiles. We do not collect your name, email address, phone number, or physical address inside the App.
+        </p>
+        <p>
+          Your game progress, settings, scores, and in-game currency are stored <strong>locally on your device</strong>. You can permanently delete all locally stored data at any time by using <strong>Settings &rarr; Reset</strong> inside the App or by uninstalling the App from your device.
         </p>
 
-        <h2>2. Üçüncü Taraf Hizmetler</h2>
+        <h2>3. In-App Purchases (v1 Notice)</h2>
+        <div class="callout">
+          In version 1.x of SNAP JAM, real-money in-app purchases (IAP) are disabled and no payment or billing information is collected or processed.
+        </div>
+
+        <h2>4. Third-Party Services &amp; Data Processed</h2>
+        <p>
+          To provide free access supported by advertisements, measure game stability, and improve gameplay quality, SNAP JAM integrates the following third-party SDKs:
+        </p>
         <ul>
           <li>
-            <strong>Google AdMob (Reklamlar):</strong> Ödüllü video reklamları ve isteğe bağlı
-            geçiş reklamları göstermek için Google Advertising ID, yaklaşık konum ve cihaz teknik
-            bilgilerini işleyebilir. Avrupa Ekonomik Alanı (AEA) ve Birleşik Krallık kullanıcıları
-            için Google UMP izin formu sunulur ve Ayarlar menüsünden güncellenebilir.
-            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
-              >Google Gizlilik Politikası</a
-            >)
+            <strong>Google AdMob</strong> (Advertising): Displays interstitial and rewarded video ads. AdMob may process your device’s Advertising ID (AAID), IP address (for approximate location/regional compliance), device and app signals, and ad interaction events (impressions, clicks, rewards).
+            For users in the European Economic Area (EEA) and the UK, SNAP JAM uses <strong>Google User Messaging Platform (UMP)</strong> to request and manage your ad consent choices before serving personalized ads.
+            <br />
+            Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> &middot;
+            How Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
           </li>
           <li>
-            <strong>Google Firebase Analytics:</strong> Bölüm zorluk dengesini ve uygulama
-            performansını iyileştirmek amacıyla anonimleştirilmiş oyun içi olaylar (bölüm başlangıç,
-            tamamlama, hata tanılama) toplanır.
+            <strong>Firebase Analytics</strong> (Analytics): Collects anonymous usage and gameplay interaction events (such as session starts, level/mode progress, and feature usage) along with basic device diagnostics to help us understand how the game is played and improve balance and performance.
+            <br />
+            Privacy Information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
           </li>
           <li>
-            <strong>Google Play Billing (Uygulama İçi Satın Alımlar):</strong> Tüm satın alımlar
-            doğrudan Google Play altyapısı üzerinden gerçekleştirilir. Kredi kartı veya finansal
-            bilgileriniz tarafımızca toplanmaz ve görüntülenmez.
+            <strong>Firebase Crashlytics</strong> (Diagnostics &amp; Crash Reporting): Collects crash logs, stack traces, and device state information (such as OS version, device model, and app version) when an error or crash occurs so we can fix bugs and keep the App stable.
+            <br />
+            Privacy Information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
           </li>
         </ul>
 
-        <h2>3. Çocukların Gizliliği</h2>
+        <h2>5. Device Permissions</h2>
         <p>
-          SNAP JAM 13 yaş ve üzeri genel izleyici kitlesi için tasarlanmıştır ve 13 yaş altındaki
-          çocuklardan bilerek kişisel veri toplamaz.
+          SNAP JAM uses standard Android permissions strictly for game functionality: internet access (for ads and anonymous telemetry), vibration (for haptic feedback), and optional local notifications (scheduled on-device reminders; no remote push server is used).
         </p>
 
-        <h2>4. Verilerinizi Silme</h2>
+        <h2>6. Children’s Privacy (13+ / Teen Audience)</h2>
         <p>
-          Oyun içindeki <strong>Ayarlar → Sıfırla</strong> seçeneğini kullanarak veya uygulamayı
-          cihazınızdan kaldırarak yerel olarak saklanan tüm oyun verilerinizi istediğiniz zaman
-          tamamen silebilirsiniz.
+          SNAP JAM is intended for a general/teen audience (<strong>13+</strong>) and is <strong>not</strong> directed at children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal data from children. If you believe a child has provided personal information, please contact us at <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>.
         </p>
 
-        <h2>5. İletişim</h2>
+        <h2>7. Your Choices &amp; Controls</h2>
+        <ul>
+          <li><strong>Ad Personalization &amp; Consent:</strong> In the EEA/UK, you can manage or withdraw consent via the UMP privacy options in the App (when available). On Android, you can also reset or delete your Advertising ID under <em>Settings &rarr; Google &rarr; Ads</em>.</li>
+          <li><strong>Local Data Deletion:</strong> Clear all local game data via <em>Settings &rarr; Reset</em> in the App, or uninstall SNAP JAM.</li>
+          <li><strong>Notifications:</strong> You can disable local reminder notifications at any time in your Android system settings.</li>
+        </ul>
+
+        <h2>8. Changes &amp; Contact</h2>
         <p>
-          Gizlilik politikası veya destek talepleri için geliştirici <strong>Talha Keskin</strong>'e
-          <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>
-          adresinden ulaşabilirsiniz.
+          We may update this Privacy Policy from time to time as features evolve (for example, if optional in-app purchases are enabled in a future release). Updates will be posted on this page with a revised date.
+        </p>
+        <p>
+          Developer Contact: <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>
         </p>
       </section>
 
-      <hr />
-
-      <section id="en">
-        <h1>SNAP JAM — Privacy Policy</h1>
-        <p class="meta">
-          Last Updated: 2026 • Developer: <strong>Talha Keskin</strong> • Package ID:
-          <code>com.snapjam.game</code>
-        </p>
-
+      <!-- TURKISH -->
+      <section id="panel-tr" class="lang-panel" lang="tr" aria-labelledby="tab-tr">
+        <h2>1. Genel Bakış</h2>
         <p>
-          This Privacy Policy explains how data is handled when you play <strong>SNAP JAM</strong>.
-          By installing or playing the game, you agree to the practices described below.
+          Bu Gizlilik Politikası, <strong>SNAP JAM</strong> (<code>com.snapjam.game</code>, “Uygulama”) Android mobil oyununu kullandığınızda verilerin nasıl işlendiğini açıklar.
+          Herhangi bir sorunuz için geliştiriciyle
+          <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a> adresinden iletişime geçebilirsiniz.
         </p>
 
-        <h2>1. Locally Stored Game Progress</h2>
+        <h2>2. Hesap Oluşturulmaz &amp; Yerel Depolama</h2>
         <p>
-          SNAP JAM does not require account registration. Your level progress, coins, unlocked
-          themes/effects, and audio preferences are stored locally on your device.
+          SNAP JAM kullanıcı hesabı oluşturmanızı, giriş yapmanızı veya bulut profili açmanızı <strong>gerektirmez</strong>. Uygulama içinde adınız, e-posta adresiniz, telefon numaranız veya fiziksel adresiniz tarafımızca toplanmaz.
+        </p>
+        <p>
+          Oyun ilerlemeniz, ayarlarınız, skorlarınız ve oyun içi bakiyeniz yalnızca <strong>cihazınızda yerel olarak</strong> saklanır. Yerel olarak tutulan tüm verileri dilediğiniz zaman Uygulama içindeki <strong>Ayarlar &rarr; Sıfırla</strong> seçeneğini kullanarak veya Uygulamayı cihazınızdan kaldırarak kalıcı olarak silebilirsiniz.
         </p>
 
-        <h2>2. Third-Party Services</h2>
+        <h2>3. Uygulama İçi Satın Alma (v1 Notu)</h2>
+        <div class="callout">
+          SNAP JAM’in v1.x sürümünde gerçek para ile uygulama içi satın alma (IAP) kapalıdır; herhangi bir ödeme veya faturalandırma verisi toplanmaz ve işlenmez.
+        </div>
+
+        <h2>4. Üçüncü Taraf Hizmetler ve İşlenen Veriler</h2>
+        <p>
+          Oyunu reklam destekli olarak ücretsiz sunabilmek, kararlılığı ölçmek ve oyun deneyimini iyileştirmek amacıyla SNAP JAM aşağıdaki üçüncü taraf SDK’ları kullanır:
+        </p>
         <ul>
           <li>
-            <strong>Google AdMob (Advertising):</strong> Used to serve rewarded video ads and
-            interstitial ads. AdMob may process your device's Advertising ID, coarse location, and
-            basic device diagnostics. Users in the EEA/UK are presented with Google's UMP consent
-            dialog and can update choices anytime in Settings.
-            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
-              >Google Privacy Policy</a
-            >)
+            <strong>Google AdMob</strong> (Reklamcılık): Geçiş (interstitial) ve ödüllü (rewarded) video reklamları gösterir. AdMob; cihazınızın Reklam Kimliğini (Advertising ID / AAID), IP adresini (yaklaşık konum ve bölgesel uyumluluk için), cihaz sinyallerini ve reklam etkileşimlerini (gösterim, tıklama, ödül) işleyebilir.
+            Avrupa Ekonomik Alanı (EEA) ve Birleşik Krallık (UK) kullanıcıları için kişiselleştirilmiş reklamlar gösterilmeden önce <strong>Google UMP (User Messaging Platform)</strong> aracılığıyla rıza yönetimi uygulanır.
+            <br />
+            Gizlilik Politikası: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> &middot;
+            Google verileri nasıl kullanır: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
           </li>
           <li>
-            <strong>Google Firebase Analytics:</strong> Collects anonymous gameplay and stability
-            events (such as level completions and crash diagnostics) to improve puzzle balance and
-            performance.
+            <strong>Firebase Analytics</strong> (Analitik): Oyunun nasıl oynandığını anlamak, dengeyi ve performansı iyileştirmek için anonim kullanım verilerini (oturum başlangıcı, seviye/mod ilerlemesi, özellik kullanımı gibi) ve temel cihaz teşhis bilgilerini toplar.
+            <br />
+            Gizlilik Bilgisi: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
           </li>
           <li>
-            <strong>Google Play Billing (In-App Purchases):</strong> All payments are securely
-            processed by Google Play. We never collect or have access to your payment credentials.
+            <strong>Firebase Crashlytics</strong> (Çökme Raporlama ve Tanılama): Bir hata veya çökme oluştuğunda hatayı tespit edip Uygulamayı kararlı tutabilmek için çökme loglarını, yığın izlerini (stack trace) ve cihaz bilgilerini (işletim sistemi sürümü, cihaz modeli, uygulama sürümü gibi) toplar.
+            <br />
+            Gizlilik Bilgisi: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
           </li>
         </ul>
 
-        <h2>3. Children's Privacy</h2>
+        <h2>5. Cihaz İzinleri</h2>
         <p>
-          SNAP JAM is intended for a general audience (13+) and does not knowingly collect personal
-          information from children under 13.
+          SNAP JAM standart Android izinlerini yalnızca oyun işlevselliği için kullanır: internet erişimi (reklamlar ve anonim telemetri için), titreşim (dokunsal geri bildirim için) ve isteğe bağlı yerel bildirimler (yalnızca cihaz içinde planlanan hatırlatıcılar; uzak bildirim sunucusu kullanılmaz).
         </p>
 
-        <h2>4. Data Deletion</h2>
+        <h2>6. Çocukların Gizliliği (13+ / Teen)</h2>
         <p>
-          You may erase all locally stored game data at any time via
-          <strong>Settings → Reset</strong> inside the app, or by uninstalling SNAP JAM from your
-          device.
+          SNAP JAM genel/genç kitleye (<strong>13+ / Teen</strong>) yöneliktir ve 13 yaşın altındaki (veya ülkenizdeki dijital rıza yaşının altındaki) çocuklara yönelik <strong>değildir</strong>. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun kişisel veri paylaştığını düşünüyorsanız lütfen <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a> üzerinden bizimle iletişime geçin.
         </p>
 
-        <h2>5. Contact</h2>
+        <h2>7. Haklarınız ve Kontroller</h2>
+        <ul>
+          <li><strong>Reklam Kişiselleştirme ve Rıza:</strong> EEA/UK bölgesindeyseniz Uygulama içindeki UMP gizlilik seçeneklerinden rızanızı yönetebilir veya geri çekebilirsiniz. Android ayarlarından (<em>Ayarlar &rarr; Google &rarr; Reklamlar</em>) Reklam Kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+          <li><strong>Yerel Verileri Silme:</strong> Uygulama içinden <em>Ayarlar &rarr; Sıfırla</em> yolunu izleyerek veya SNAP JAM’i kaldırarak tüm yerel oyun verilerini silebilirsiniz.</li>
+          <li><strong>Bildirimler:</strong> Yerel hatırlatma bildirimlerini dilediğiniz zaman Android sistem ayarlarından kapatabilirsiniz.</li>
+        </ul>
+
+        <h2>8. Değişiklikler ve İletişim</h2>
         <p>
-          For privacy questions or support requests, please contact <strong>Talha Keskin</strong> at
-          <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>.
+          Uygulama özellikleri geliştikçe (örneğin gelecek sürümlerde isteğe bağlı uygulama içi satın almalar etkinleştirildiğinde) bu Gizlilik Politikası güncellenebilir. Güncellemeler güncellenmiş tarih ile bu sayfada yayınlanır.
+        </p>
+        <p>
+          Geliştirici İletişim: <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>
         </p>
       </section>
     </main>
-  </body>
+
+    <footer>
+      SNAP JAM (<code>com.snapjam.game</code>) &middot; <a href="mailto:talha.keskin1@outlook.com">talha.keskin1@outlook.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.getElementById('panel-en').classList.toggle('active', isEn);
+      document.getElementById('panel-tr').classList.toggle('active', !isEn);
+      document.getElementById('tab-en').setAttribute('aria-selected', String(isEn));
+      document.getElementById('tab-tr').setAttribute('aria-selected', String(!isEn));
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) {
+      setLang('tr');
+    }
+  </script>
+</body>
 </html>
